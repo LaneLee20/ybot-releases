@@ -4,8 +4,8 @@ YBot 官方安装包与自动更新发布仓库（自动更新通道）。
 
 ## 最新版本
 
-- **YBot v1.19.16**（2026-12-30）
-  - Release 页面：https://github.com/LaneLee20/ybot-releases/releases/tag/v1.19.16
+- **YBot v1.19.17**（2026-12-30）
+  - Release 页面：https://github.com/LaneLee20/ybot-releases/releases/tag/v1.19.17
   - 自动更新清单：`latest.yml`（由客户端「设置 → 关于我们 → 检查更新」自动读取）
 
 ## 更新与下载说明
